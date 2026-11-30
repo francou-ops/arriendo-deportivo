@@ -131,7 +131,15 @@ Cada pestaña recarga sus datos desde la base al abrirla, y los errores se muest
 
 ### Capturas
 
-Pendiente: agregar las capturas de cada pestaña en una carpeta `capturas/`.
+![Pestaña Categorías](capturas/categorias.png)
+
+![Pestaña Clientes](capturas/clientes.png)
+
+![Pestaña Equipos](capturas/equipos.png)
+
+![Pestaña Arriendos](capturas/arriendos.png)
+
+![Pestaña Gráficos](capturas/graficos.png)
 
 ## Gráficos
 
