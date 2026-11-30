@@ -58,15 +58,25 @@ Tkinter viene incluido con Python. En algunas distribuciones de Linux hay que in
 
 ## Base de datos
 
-- La base de datos se crea automáticamente al abrir la aplicación (`main.py` llama a `crear_tablas()`), por lo que no se incluye en el repositorio.
-- Los datos se guardan en `arriendos.db` y se conservan al cerrar y volver a abrir la aplicación.
-- Para cargar datos de ejemplo (3 categorías, 5 equipos, 3 clientes y 7 arriendos), ejecutar una vez:
+La aplicación crea las tablas de SQLite al iniciar y guarda los datos en `arriendos.db`. El archivo se crea en la carpeta desde la que ejecutas los comandos. Los datos se conservan al cerrar y volver a abrir la aplicación.
+
+### Cargar datos de ejemplo
+
+Desde la carpeta del proyecto, ejecuta uno de estos comandos para cargar 3 categorías, 5 equipos, 3 clientes y 7 arriendos.
+
+Con `uv`:
+
+```bash
+uv run python seeder.py
+```
+
+Con el entorno virtual activado:
 
 ```bash
 python seeder.py
 ```
 
-El seeder solo carga los datos si la base está vacía. Para empezar desde cero, se borra el archivo `arriendos.db` y se vuelve a abrir la aplicación.
+Si ya existe alguna categoría, el seeder muestra «La base ya tiene datos.» y omite la carga. Para empezar con una base vacía, cierra la aplicación, renombra `arriendos.db` a `arriendos_respaldo.db` y vuelve a abrirla. Puedes ejecutar el seeder de nuevo sobre esa base vacía.
 
 ## Modelo de datos
 
@@ -131,7 +141,15 @@ Cada pestaña recarga sus datos desde la base al abrirla, y los errores se muest
 
 ### Capturas
 
-Pendiente: agregar las capturas de cada pestaña en una carpeta `capturas/`.
+![Pestaña Categorías](capturas/categorias.png)
+
+![Pestaña Clientes](capturas/clientes.png)
+
+![Pestaña Equipos](capturas/equipos.png)
+
+![Pestaña Arriendos](capturas/arriendos.png)
+
+![Pestaña Gráficos](capturas/graficos.png)
 
 ## Gráficos
 
